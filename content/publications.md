@@ -3,6 +3,11 @@ title: Publications
 # hide_footer: true
 ---
 ### Recent publications
+
+<b><a href="https://arxiv.org/abs/2601.22424">Toward Third-Party Assurance of AI Systems: Design Requirements, Prototype, and Early Testing</a></b><br>
+Rachel M. Kim, Blaine Kuehnert, Alice Lai, Kenneth Holstein, Hoda Heidari, Rayid Ghani<br>
+<i>ArXiv 2026</i>
+
 <b><a href="https://ojs.aaai.org/index.php/AAAI/article/view/30246">Preventing Eviction-Caused Homelessness through ML-Informed Distribution of Rental Assistance</a></b><br>
 Catalina Vajiac, Arun Frey, Joachim Baumann, Abigail Smith, Kasun Amarasinghe, Alice Lai, Kit T. Rodolfa, Rayid Ghani<br>
 <i>AAAI 2024</i>

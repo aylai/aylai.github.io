@@ -6,30 +6,14 @@
     <description>Recent content in Home on Alice Lai</description>
     <generator>Hugo -- 0.148.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Sun, 03 Apr 2022 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Apr 2022 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>I like to roar</title>
-      <link>http://localhost:1313/posts/2022-04-03-i-like-to-roar/</link>
-      <pubDate>Sun, 03 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/2022-04-03-i-like-to-roar/</guid>
-      <description>&lt;p&gt;Hi, quick update from me. I just want to let everyone know that I like roaring.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Today I made friends</title>
-      <link>http://localhost:1313/posts/2022-04-02-today-i-made-friends/</link>
-      <pubDate>Sat, 02 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/2022-04-02-today-i-made-friends/</guid>
-      <description>&lt;p&gt;I got lost in the woods today. Two friends, a Meerkat and a Warthog, found me,
-sung a song with me and gave my life new meaning. Today was a good day.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Vegan experiment</title>
-      <link>http://localhost:1313/posts/2022-04-01-vegan-experiment/</link>
+      <title>title test</title>
+      <link>http://localhost:1313/posts/2022-04-01-title-test/</link>
       <pubDate>Fri, 01 Apr 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/posts/2022-04-01-vegan-experiment/</guid>
-      <description>&lt;p&gt;I tried to become a vegan today. I made it to lunch time and couldn&amp;rsquo;t bear the
-sight of another green leaf. Yuck!&lt;/p&gt;</description>
+      <guid>http://localhost:1313/posts/2022-04-01-title-test/</guid>
+      <description>&lt;p&gt;post test&lt;/p&gt;</description>
     </item>
     <item>
       <title>About</title>
@@ -47,18 +31,16 @@ sight of another green leaf. Yuck!&lt;/p&gt;</description>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/publications/</guid>
       <description>&lt;h3 id=&#34;recent-publications&#34;&gt;Recent publications&lt;/h3&gt;
+&lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://arxiv.org/abs/2601.22424&#34;&gt;Toward Third-Party Assurance of AI Systems: Design Requirements, Prototype, and Early Testing&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
+Rachel M. Kim, Blaine Kuehnert, Alice Lai, Kenneth Holstein, Hoda Heidari, Rayid Ghani&lt;br&gt;
+&lt;i&gt;ArXiv 2026&lt;/i&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://ojs.aaai.org/index.php/AAAI/article/view/30246&#34;&gt;Preventing Eviction-Caused Homelessness through ML-Informed Distribution of Rental Assistance&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
 Catalina Vajiac, Arun Frey, Joachim Baumann, Abigail Smith, Kasun Amarasinghe, Alice Lai, Kit T. Rodolfa, Rayid Ghani&lt;br&gt;
 &lt;i&gt;AAAI 2024&lt;/i&gt;&lt;/p&gt;
 &lt;h3 id=&#34;phd-thesis&#34;&gt;PhD thesis&lt;/h3&gt;
 &lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://www.ideals.illinois.edu/items/109478&#34;&gt;Textual Entailment from Image Caption Denotations&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
 Advised by Julia Hockenmaier&lt;br&gt;
-Committee: Katrin Erk, Dan Roth, ChengXiang Zhai&lt;/p&gt;
-&lt;h3 id=&#34;phd-publications&#34;&gt;PhD publications&lt;/h3&gt;
-&lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://aclanthology.org/W18-5023/&#34;&gt;Discourse Coherence in the Wild: A Dataset, Evaluation, and Methods&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
-Alice Lai and Joel Tetreault&lt;br&gt;
-&lt;i&gt;SIGDIAL 2018&lt;/i&gt;&lt;br&gt;
-[&lt;a href=&#34;https://github.com/aylai/DiscourseCoherence&#34;&gt;Code&lt;/a&gt;] [&lt;a href=&#34;https://github.com/aylai/GCDC-corpus&#34;&gt;Data&lt;/a&gt;] [&lt;a href=&#34;https://aclanthology.org/attachments/W18-5023.Attachment.pdf&#34;&gt;Supplementary Material&lt;/a&gt;]&lt;/p&gt;</description>
+Committee: Katrin Erk, Dan Roth, ChengXiang Zhai&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
