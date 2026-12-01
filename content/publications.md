@@ -4,6 +4,10 @@ title: Publications
 ---
 ### Recent publications
 
+<b><a href="https://analytics.alleghenycounty.us/2026/11/30/rental-assistance-and-predictive-risk-modeling/">Reducing entry into homelessness through analytics-informed rental assistance distribution.</a></b><br>
+Alice Lai, Kasun Amarasinghe, Rayid Ghani, Colleen Cain, Kathryn Collins.<br> 
+Allegheny County Department of Human Services & Carnegie Mellon University. Posted November 2026.
+
 <b><a href="https://dl.acm.org/doi/10.1145/3805689.3806759">Toward Third-Party Assurance of AI Systems: Design Requirements, Prototype, and Early Testing</a></b><br>
 Rachel M. Kim, Blaine Kuehnert, Alice Lai, Kenneth Holstein, Hoda Heidari, Rayid Ghani<br>
 <i>FAccT 2026</i>
