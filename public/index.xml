@@ -4,7 +4,7 @@
     <title>Home on Alice Lai</title>
     <link>http://localhost:1313/</link>
     <description>Recent content in Home on Alice Lai</description>
-    <generator>Hugo -- 0.148.1</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 01 Apr 2022 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
@@ -31,16 +31,15 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/publications/</guid>
       <description>&lt;h3 id=&#34;recent-publications&#34;&gt;Recent publications&lt;/h3&gt;
-&lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://arxiv.org/abs/2601.22424&#34;&gt;Toward Third-Party Assurance of AI Systems: Design Requirements, Prototype, and Early Testing&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
+&lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://analytics.alleghenycounty.us/2026/11/30/rental-assistance-and-predictive-risk-modeling/&#34;&gt;Reducing Entry into Homelessness through Analytics-Informed Rental Assistance Distribution&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
+Alice Lai, Kasun Amarasinghe, Rayid Ghani, Colleen Cain, Kathryn Collins&lt;br&gt;
+Allegheny County Department of Human Services &amp;amp; Carnegie Mellon University, posted November 2026&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://dl.acm.org/doi/10.1145/3805689.3806759&#34;&gt;Toward Third-Party Assurance of AI Systems: Design Requirements, Prototype, and Early Testing&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
 Rachel M. Kim, Blaine Kuehnert, Alice Lai, Kenneth Holstein, Hoda Heidari, Rayid Ghani&lt;br&gt;
-&lt;i&gt;ArXiv 2026&lt;/i&gt;&lt;/p&gt;
+&lt;i&gt;FAccT 2026&lt;/i&gt;&lt;/p&gt;
 &lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://ojs.aaai.org/index.php/AAAI/article/view/30246&#34;&gt;Preventing Eviction-Caused Homelessness through ML-Informed Distribution of Rental Assistance&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
 Catalina Vajiac, Arun Frey, Joachim Baumann, Abigail Smith, Kasun Amarasinghe, Alice Lai, Kit T. Rodolfa, Rayid Ghani&lt;br&gt;
-&lt;i&gt;AAAI 2024&lt;/i&gt;&lt;/p&gt;
-&lt;h3 id=&#34;phd-thesis&#34;&gt;PhD thesis&lt;/h3&gt;
-&lt;p&gt;&lt;b&gt;&lt;a href=&#34;https://www.ideals.illinois.edu/items/109478&#34;&gt;Textual Entailment from Image Caption Denotations&lt;/a&gt;&lt;/b&gt;&lt;br&gt;
-Advised by Julia Hockenmaier&lt;br&gt;
-Committee: Katrin Erk, Dan Roth, ChengXiang Zhai&lt;/p&gt;</description>
+&lt;i&gt;AAAI 2024&lt;/i&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
